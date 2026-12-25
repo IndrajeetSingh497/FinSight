@@ -135,6 +135,7 @@ Supplier invoice received by email
 The four n8n workflows form the operational process. Insert the final workflow screenshots and exported workflow JSON references in the spaces below.
 
 ### 5.1 Reference Data Import
+<img width="2314" height="1102" alt="Reference Data Import" src="https://github.com/user-attachments/assets/d250d87b-7294-467d-a5b3-b63bd0b53641" />
 
 **Purpose:** Load and maintain the reference information required by invoice validation.
 
@@ -145,16 +146,8 @@ The four n8n workflows form the operational process. Insert the final workflow s
 
 **Business role:** Validation depends on reliable reference data. The workflow makes the relevant vendor, PO and GRN information available to the invoice-processing workflow.
 
-**Evidence / screenshot:**  
-`[Insert Reference Data Import workflow screenshot here]`
-
-**Workflow export / file reference:**  
-`[Insert exported workflow JSON filename or repository link here]`
-
-**Key nodes and configuration:**  
-`[Document source, mapping, data-cleaning, database insert/update and error-handling nodes here]`
-
 ### 5.2 Gmail Invoice Intake
+<img width="1824" height="873" alt="gmail invoice intake" src="https://github.com/user-attachments/assets/178e5071-e421-4550-ad04-5d81750d6062" />
 
 **Purpose:** Receive supplier invoice documents and prepare structured invoice data for validation.
 
@@ -170,16 +163,8 @@ The four n8n workflows form the operational process. Insert the final workflow s
 
 **Control principle:** Extracted values are not treated as proof that the invoice is correct. They must be checked against the reference data and validation rules. Missing or uncertain information should remain missing/flagged rather than being invented.
 
-**Evidence / screenshot:**  
-`[Insert Gmail Invoice Intake workflow screenshot here]`
-
-**Workflow export / file reference:**  
-`[Insert exported workflow JSON filename or repository link here]`
-
-**Key nodes and configuration:**  
-`[Document Gmail trigger, attachment handling, PDF extraction, Ollama/Qwen prompt and structured-output validation here]`
-
 ### 5.3 Invoice & Exception Management
+<img width="1718" height="1192" alt="Invoice   Exception Management" src="https://github.com/user-attachments/assets/e821d0d4-325f-44b9-8b1e-29dca216c98a" />
 
 **Purpose:** Apply the validation framework, record results and create exception records when a check fails.
 
@@ -191,16 +176,8 @@ The four n8n workflows form the operational process. Insert the final workflow s
 - Create exception records for failed controls.
 - Record exception priority, department and status where configured.
 
-**Evidence / screenshot:**  
-`[Insert Invoice & Exception Management workflow screenshot here]`
-
-**Workflow export / file reference:**  
-`[Insert exported workflow JSON filename or repository link here]`
-
-**Key nodes and configuration:**  
-`[Document database lookups, validation logic, status routing, exception creation and audit logging here]`
-
 ### 5.4 Exception Resolution
+<img width="2283" height="1183" alt="Exception Resolution" src="https://github.com/user-attachments/assets/10f99dbc-c278-441f-a7b1-77f59440f5cd" />
 
 **Purpose:** Allow an employee to review an exception, record a decision and submit supporting information or a corrected invoice for revalidation.
 
@@ -220,16 +197,6 @@ The four n8n workflows form the operational process. Insert the final workflow s
 5. Where a corrected invoice is supplied, it is processed through invoice validation again.
 6. The original/corrected invoice relationship and resolution history are retained in the data model.
 
-**Evidence / screenshot:**  
-`[Insert Exception Resolution workflow screenshot here]`
-
-**Workflow export / file reference:**  
-`[Insert exported workflow JSON filename or repository link here]`
-
-**Key nodes and configuration:**  
-`[Document form, exception lookup, save resolution, update exception, corrected-document handling and revalidation nodes here]`
-
----
 
 ## 6. Validation framework and business meaning
 
